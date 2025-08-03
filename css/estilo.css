@@ -1,0 +1,35 @@
+.color {
+	background-color: #340934;
+	padding-right: 7px;
+	border-bottom-right-radius: 20px;
+	padding-top: 7px;
+	border-top-right-radius: 15px;
+	box-shadow: 2px 1px 1px #fff;
+	transition: box-shadow 1s, background-color 1s;
+}
+
+.color:hover {
+	box-shadow: 1px 2px 1px #340934;
+	background-color: #ff45;
+}
+
+.texto_link {
+	color: #878333;
+}
+
+.texto_link:hover {
+	background-color: #2DEF34;
+	padding: 5px;
+	text-decoration: none;
+}
+
+.acesso_link {
+	padding: 10px;
+	background-color: #2DEF34;
+	transition: background-color 1s;
+}
+
+.acesso_link:hover {
+	background-color: #000102;
+	text-decoration: none;
+}
